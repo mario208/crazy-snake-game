@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crazy Snake | Premium Edition</title>
+    <link rel="stylesheet" href="snake.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">CRAZY <span>SNAKE</span></div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Play</a></li>
+                <li><a href="#">Leaderboard</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+            <div class="theme-switch-wrapper">
+                <span id="theme-label">Night Owl</span>
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider"></div>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <div class="game-container">
+        <div class="hud">
+            <div class="stat-box">
+                <span class="label">SCORE</span>
+                <span id="scoreVal" class="value">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">BEST</span>
+                <span id="highScoreVal" class="value">0</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">LEVEL</span>
+                <span id="levelVal" class="value">1</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="board"></canvas>
+            
+            <div id="game-over-screen" class="hidden">
+                <h1>GAME OVER</h1>
+                <p>Final Score: <span id="finalScore">0</span></p>
+                <div id="new-record-msg" class="hidden">✨ NEW RECORD! ✨</div>
+                <button onclick="resetGame()">PLAY AGAIN</button>
+            </div>
+        </div>
+        
+        <p class="controls-hint">Use <b>Arrow Keys</b> to Navigate</p>
+    </div>
+
+    <script src="Snake.js"></script>
+</body>
+</html>
